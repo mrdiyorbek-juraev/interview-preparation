@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"427d37abad110724","type":"file","file":"Articles/Framer — Sites now become interactive 50% faster/Pasted image 20260706131500.png","x":-340,"y":-460,"width":640,"height":270,"color":"1"},
+		{"id":"e19c8f897b8f879e","type":"file","file":"Articles/Framer — Sites now become interactive 50% faster/Pasted image 20260706131517.png","x":-100,"y":280,"width":639,"height":280,"color":"4"},
+		{"id":"d535f0ba9d764061","type":"text","text":"As a first instinct, we reached for memoization (React.memo) — surely that would stop React from rendering those components again, right? No, because React schedules re-renders for the children of the Suspense boundary.\n\nTo fix it, we’ve added granular Suspense boundaries around components that fetch data:","x":-681,"y":0,"width":500,"height":180},
+		{"id":"b418be40f4881fd9","type":"text","text":"Previously,  used a single instance of Suspense for that purpose. Here’s very simplified how that looked like","x":-181,"y":-720,"width":301,"height":100}
+	],
+	"edges":[
+		{"id":"ed03dc45172ec3bc","fromNode":"427d37abad110724","fromSide":"bottom","toNode":"e19c8f897b8f879e","toSide":"top"},
+		{"id":"b3a58e7c9b9a39dd","fromNode":"d535f0ba9d764061","fromSide":"bottom","toNode":"e19c8f897b8f879e","toSide":"top"},
+		{"id":"093f004f59e60421","fromNode":"b418be40f4881fd9","fromSide":"bottom","toNode":"427d37abad110724","toSide":"top"}
+	]
+}

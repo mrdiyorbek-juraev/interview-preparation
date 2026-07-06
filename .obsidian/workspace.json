@@ -1,0 +1,234 @@
+{
+  "main": {
+    "id": "9d5ea42f4a147559",
+    "type": "split",
+    "children": [
+      {
+        "id": "44eb36c36865b2ac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6f35b5a5b5d978e9",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Articles/Framer — Sites now become interactive 50% faster/Solution.canvas",
+                "viewState": {
+                  "x": -71,
+                  "y": 23.24676105572081,
+                  "zoom": -1.0196926410071618
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Solution"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8897e2e4ba8bc818",
+    "type": "split",
+    "children": [
+      {
+        "id": "b99af2ed3de70554",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "45a6fb32c139ab19",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byModifiedTimeReverse",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "09e89adc9c04b7ac",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ca75ee6dc79d260f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1c9fd988cad696d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "ec60f9ce90033b73",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a403b1d173def790",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Articles/Framer — Sites now become interactive 50% faster/Solution.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Solution"
+            }
+          },
+          {
+            "id": "a8ac2bf4faf436ad",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Frontend System Design/FE_SE_Handbook.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from FE_SE_Handbook"
+            }
+          },
+          {
+            "id": "3a281ee0bf542444",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "19c844c3f42892a4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "92a9b66d8ee202c5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Frontend System Design/FE_SE_Handbook.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of FE_SE_Handbook"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 607.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6f35b5a5b5d978e9",
+  "lastOpenFiles": [
+    "TypeScript/Untitled.md",
+    "Security/Untitled.md",
+    "Resources/Untitled.md",
+    "React/Untitled.md",
+    "Projects/Untitled.md",
+    "Performance/Untitled.md",
+    "Networking/Untitled.md",
+    "Mistakes/Untitled.md",
+    "JavaScript/What is JavaScript/Untitled.md",
+    "JavaScript/this/Untitled.md",
+    "JavaScript/Scope/Untitled.md",
+    "JavaScript/Prototype/Untitled.md",
+    "JavaScript/Promises/Untitled.md",
+    "JavaScript/Objects/Untitled.md",
+    "JavaScript/Modules/Untitled.md",
+    "JavaScript/Memory Leaks/Untitled.md",
+    "JavaScript/Memory Heap/Untitled.md",
+    "JavaScript/Lexical Environment/Untitled.md",
+    "JavaScript/JavaScript Engine (V8)/Untitled.md",
+    "JavaScript/Hoisting/Untitled.md",
+    "JavaScript/Garbage Collection/Untitled.md",
+    "JavaScript/Functions/Untitled.md",
+    "JavaScript/Execution Context/Untitled.md",
+    "JavaScript/Event Loop/Untitled.md",
+    "JavaScript/Closures/Untitled.md",
+    "JavaScript/Classes/Untitled.md",
+    "Articles/How We Reduced Text Input Lag to Improve Web Performance A Grammarly Case Study",
+    "Articles/Framer — Sites now become interactive 50% faster/Solution.canvas",
+    "Frontend System Design/FE_SE_Handbook.pdf",
+    "Articles/How Framer sites use Traffic-aware Pre-Rendering",
+    "Articles/Framer — Sites now become interactive 50% faster/Pasted image 20260706131500.png",
+    "Articles/Framer — Sites now become interactive 50% faster/Pasted image 20260706131517.png",
+    "Frontend System Design/Unconfirmed 549983.crdownload",
+    "Articles/Framer — Sites now become interactive 50% faster/Untitled",
+    "Articles/Framer — Sites now become interactive 50% faster",
+    "Articles/Framer — How Framer does AVIF/Untitled.canvas",
+    "Articles/Framer — How Framer does AVIF",
+    "Articles",
+    "JavaScript/Memory Leaks",
+    "JavaScript/Garbage Collection",
+    "Untitled.canvas",
+    "Untitled 1.canvas"
+  ]
+}

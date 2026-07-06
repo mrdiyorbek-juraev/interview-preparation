@@ -1,0 +1,3 @@
+JavaScript is a high-level, dynamically typed, garbage-collected, prototype-based, multi-paradigm programming language defined by the ECMAScript specification and executed by JavaScript engines such as **V8**, **SpiderMonkey**, and **JavaScriptCore**. It is designed to provide a portable execution environment across different hosts, such as browsers, servers, and embedded runtimes.
+
+https://javascript.info/intro
