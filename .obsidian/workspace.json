@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "44eb36c36865b2ac",
+        "id": "f28b5bd3398bb059",
         "type": "tabs",
         "children": [
           {
-            "id": "6f35b5a5b5d978e9",
+            "id": "f7d7e774beabd4ae",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Array/How RAM works.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "How RAM works"
             }
           }
         ]
@@ -90,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "DSA/Array/How RAM works.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for How RAM works"
             }
           },
           {
@@ -178,11 +183,21 @@
       "bases:Create new base": false
     }
   },
-  "active": "6f35b5a5b5d978e9",
+  "active": "f7d7e774beabd4ae",
   "lastOpenFiles": [
+    "DSA/DSA - Overview.md",
+    "DSA/Array/How RAM works.md",
+    "DSA/Array/Images/Pasted image 20260706191723.png",
+    "DSA/Array/Images",
+    "DSA/Array/Images/Pasted image 20260706191636.png",
+    "().md",
+    "Union Find.md",
+    "DSA/Array",
+    "Architecture/Untitled.md",
+    "Articles/Framer — Sites now become interactive 50% faster/Solution.canvas",
+    "Projects.md",
     "obsidian.png",
     "image.png",
-    "Articles/Framer — Sites now become interactive 50% faster/Solution.canvas",
     "README.md",
     "TypeScript/Untitled.md",
     "Security/Untitled.md",
@@ -202,12 +217,6 @@
     "JavaScript/Memory Leaks/Untitled.md",
     "JavaScript/Memory Heap/Untitled.md",
     "JavaScript/Lexical Environment/Untitled.md",
-    "JavaScript/JavaScript Engine (V8)/Untitled.md",
-    "JavaScript/Hoisting/Untitled.md",
-    "JavaScript/Garbage Collection/Untitled.md",
-    "JavaScript/Functions/Untitled.md",
-    "JavaScript/Execution Context/Untitled.md",
-    "JavaScript/Event Loop/Untitled.md",
     "Articles/How We Reduced Text Input Lag to Improve Web Performance A Grammarly Case Study",
     "Frontend System Design/FE_SE_Handbook.pdf",
     "Articles/How Framer sites use Traffic-aware Pre-Rendering",
@@ -219,8 +228,6 @@
     "Articles/Framer — How Framer does AVIF/Untitled.canvas",
     "Articles/Framer — How Framer does AVIF",
     "Articles",
-    "JavaScript/Memory Leaks",
-    "JavaScript/Garbage Collection",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
