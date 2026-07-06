@@ -1,4 +1,4 @@
-![[obsidian.png]]
+![Frontend Engineering Mastery](obsidian.png)
 
 # Frontend Engineering Mastery
 
