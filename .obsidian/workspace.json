@@ -11,17 +11,10 @@
             "id": "6f35b5a5b5d978e9",
             "type": "leaf",
             "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Articles/Framer — Sites now become interactive 50% faster/Solution.canvas",
-                "viewState": {
-                  "x": -71,
-                  "y": 23.24676105572081,
-                  "zoom": -1.0196926410071618
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Solution"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -97,7 +90,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Articles/Framer — Sites now become interactive 50% faster/Solution.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -107,7 +99,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Solution"
+              "title": "Backlinks"
             }
           },
           {
@@ -188,6 +180,10 @@
   },
   "active": "6f35b5a5b5d978e9",
   "lastOpenFiles": [
+    "obsidian.png",
+    "image.png",
+    "Articles/Framer — Sites now become interactive 50% faster/Solution.canvas",
+    "README.md",
     "TypeScript/Untitled.md",
     "Security/Untitled.md",
     "Resources/Untitled.md",
@@ -212,10 +208,7 @@
     "JavaScript/Functions/Untitled.md",
     "JavaScript/Execution Context/Untitled.md",
     "JavaScript/Event Loop/Untitled.md",
-    "JavaScript/Closures/Untitled.md",
-    "JavaScript/Classes/Untitled.md",
     "Articles/How We Reduced Text Input Lag to Improve Web Performance A Grammarly Case Study",
-    "Articles/Framer — Sites now become interactive 50% faster/Solution.canvas",
     "Frontend System Design/FE_SE_Handbook.pdf",
     "Articles/How Framer sites use Traffic-aware Pre-Rendering",
     "Articles/Framer — Sites now become interactive 50% faster/Pasted image 20260706131500.png",
